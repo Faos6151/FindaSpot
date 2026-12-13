@@ -1,6 +1,6 @@
 # FindaSpot — Lean Canvas
 
-https://docs.google.com/presentation/d/1maTYebufh8DFz1bK9gK6hgGIUxO18LXvhIl0IVHJOZE/edit?usp=sharing
+[FindASpot Lean Canvas Slide](https://docs.google.com/presentation/d/1maTYebufh8DFz1bK9gK6hgGIUxO18LXvhIl0IVHJOZE/edit?usp=sharing)
 
 **Date:** 12/13/26
 **Team:** 305Soft Team 17
