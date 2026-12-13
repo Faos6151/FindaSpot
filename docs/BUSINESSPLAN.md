@@ -1,6 +1,8 @@
 # FindaSpot — Lean Canvas
 
-**Date:** 10/15/26
+https://docs.google.com/presentation/d/1maTYebufh8DFz1bK9gK6hgGIUxO18LXvhIl0IVHJOZE/edit?usp=sharing
+
+**Date:** 12/13/26
 **Team:** 305Soft Team 17
 
 ---
@@ -13,42 +15,49 @@
 
 ## Solution
 
-- Color-coded interactive map showing lot availability.
-- Permit and rule directory for each lot.
-- Crowdsourced traffic updates & Google Maps integration. Plan with built-in AI.
+- Live feed page showing current reported lot occupancy.
+- Live updating stats page showing the average occupancy of each lot
 
 ## Unique Value Proposition
 
-Instead of jumping around for 30 minutes every day, easily find a spot that works for you and your schedule.
+Know which lots contain open parking spaces and what permits are required. Real-time lot occupancy, clear parking rules, and smarter commute timing in one live feed.
 
 ## Advantage
 
-SpotHero offers spot reservation services for events. For this app, we won't be doing spot reservation. Rather, we would be telling people if spots are free and lots have availability.
+Has a real time feed that showcases current lot status from user input.
 
 ## Customer Segments
 
-- Primary audience of college students and young professionals commuting multiple times a week.
-- Drivers burdened by limited campus/city parking and time-sensitive schedules.
-- Early adopters are student commuters at universities facing severe parking lot congestion.
+- Institutions interested in parking data/statistics and better campus traffic flow.
+- Drivers who regularly travel to busy areas or workplaces and want real-time lot availability and traffic/lot trends to plan their commute schedule. 
+
 
 ## Key Metrics
 
-- User reports of lot conditions (free parking spots, traffic conditions, etc.)
+- Onboarding completion rate
+- NPS
+- Retention
 
 ## Channels
 
-Word of mouth from existing users and flyer advertisement. Intended for inbound users, through an indirect nature.
+Social media marketing.
+Contacting schools transportation departments with demo services.
+Affiliate marketing by getting university socialites to promote on social media
 
 ## Cost Structure
 
 | Type | Costs |
 |------|-------|
-| **Fixed** | App store fees ($99/yr Apple, $25 Google), web domain, developer time |
-| **Variable** | Google Maps API usage, hosting and database, Stripe fees (2.9% + $0.30) |
-| **Other** | Gemini API and marketing |
+- Firebase Cloud Storage
+- Firebase Cloud Firestore
+- Firebase Cloud Functions
+- Firebase Remote Config
+- Google Maps API
+- Weather API?
+
 
 ## Revenue Streams
 
 - **Institutional licensing:** Universities and cities can license parking analytics to understand parking demand.
-- **Free/Premium users:** Free users get the main parking lot-finding functionality with a limited AI chat. Premium users get full AI chat, quicker reports, and parking analytics.
+- **Google AdMob:** Paid advertising through google banner ads
 - **Local sponsors:** On-campus businesses and resources can advertise near close lots.
