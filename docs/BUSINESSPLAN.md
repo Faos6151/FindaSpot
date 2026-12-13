@@ -41,19 +41,17 @@ Has a real time feed that showcases current lot status from user input.
 ## Channels
 
 Social media marketing.
-Contacting schools transportation departments with demo services.
-Affiliate marketing by getting university socialites to promote on social media
+Contacting universities transportation departments with demo services.
+Affiliate marketing by getting university socialites to promote FindASpot on social media
 
 ## Cost Structure
 
-| Type | Costs |
-|------|-------|
-- Firebase Cloud Storage
-- Firebase Cloud Firestore
-- Firebase Cloud Functions
-- Firebase Remote Config
-- Google Maps API
-- Weather API?
+- Firebase Cloud Storage ( Blaze Plan,  Free up to 5 GB-months stored, 100 GB/month downloaded, 5K uploads/month, and 50K downloads/month (in eligible US regions), then billed at Google Cloud Storage / App Engine rates (around $0.026/GB stored and $0.12/GB egress))
+- Firebase Cloud Firestore ( Blaze Plan,  Free up to 1 GiB stored, 50K reads/day, 20K writes/day, 20K deletes/day, and 10 GiB/month egress, then billed per operation and GiB )
+- Firebase Cloud Functions ( Blaze Plan, Free up to 2M invocations/month, 400K GB-seconds, 200K CPU-seconds, and 5 GB egress/month, then $0.40 per million invocations plus compute (vCPU/GiB-seconds), outbound data, and build/registry)
+- Firebase Remote Config ( Blaze Plan,  Free up to 100,000 direct fetch requests/day per project, then $0.06 per 10K requests (100,001–10M/day) and $0.01 per 10K requests above 10M/day)
+- Google Maps API ( Free )
+- Open Weather API ( 1,000 API calls free every day. US$0.0015 per additional API call )
 
 
 ## Revenue Streams
