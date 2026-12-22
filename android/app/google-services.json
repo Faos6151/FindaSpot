@@ -1,0 +1,122 @@
+{
+  "project_info": {
+    "project_number": "491385315194",
+    "project_id": "find-a-spot-fyfy1p",
+    "storage_bucket": "find-a-spot-fyfy1p.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491385315194:android:9b49fbac32a99035a380c3",
+        "android_client_info": {
+          "package_name": "com.mycompany.findaspot"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "491385315194-ini7pc2dvc3ectgva5912cufea080obv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.findaspot",
+            "certificate_hash": "ce378dbc13747c5041d3dc9f7cc33951527f5e07"
+          }
+        },
+        {
+          "client_id": "491385315194-q28dsb0umd3h1pbefp5s4thvgi7giidt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.findaspot",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "491385315194-67ed3ril51me31b8iauo00cg3omtno5a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7LLCuiLtbjhqjCWT5N5qRktyyKZKVZms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "491385315194-67ed3ril51me31b8iauo00cg3omtno5a.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "491385315194-0tdnpmn654dprt58h9h58r41raqnua6a.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "edu.uri.csc305.f26t17"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491385315194:android:bd06b575407c40c4a380c3",
+        "android_client_info": {
+          "package_name": "edu.uri.csc305.f26t17"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "491385315194-7pd3iacdk41i9mjsad6lhfjio7kim5oe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "edu.uri.csc305.f26t17",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "491385315194-od6bu9lri2vcs7g83giluv3velrp4tbj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "edu.uri.csc305.f26t17",
+            "certificate_hash": "cef680debc3e36e60076cfba6597787f2b84fa16"
+          }
+        },
+        {
+          "client_id": "491385315194-u7d5hu7doqol8tahos40eds42f4ppch9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "edu.uri.csc305.f26t17",
+            "certificate_hash": "b2d9a56d69055ca7395e7ffb9c24951dfef2b99e"
+          }
+        },
+        {
+          "client_id": "491385315194-67ed3ril51me31b8iauo00cg3omtno5a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7LLCuiLtbjhqjCWT5N5qRktyyKZKVZms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "491385315194-67ed3ril51me31b8iauo00cg3omtno5a.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "491385315194-0tdnpmn654dprt58h9h58r41raqnua6a.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "edu.uri.csc305.f26t17"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
